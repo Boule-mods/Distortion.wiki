@@ -22,7 +22,7 @@ In this configuration, the diode is oriented to conduct during the negative half
 
 <i align="center">
   
-![Negative side clipping](https://raw.githubusercontent.com/Boule-mods/Distortion/main/Images/clipping_neg.PNG)
+![Negative side clipping](https://raw.githubusercontent.com/Boule-mods/Distortion/main/Diode-Clipping/Images/clipping_neg.PNG)
 
 </i>
 
