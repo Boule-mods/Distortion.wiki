@@ -10,21 +10,10 @@ There are two common types of diode clipping configurations:
 
 In this configuration, the diode is oriented to allow current flow during the positive half-cycle of the input signal. If the voltage across the diode exceeds its forward voltage drop during the positive half-cycle, the diode becomes forward-biased, allowing current to flow and resulting in positive clipping.
 
-<i align="center">
-  
-  ![clipping_polarity_2](Images/clipping_pos.PNG)
-
-</i>
 
 ### Negative Clipper:
 
 In this configuration, the diode is oriented to conduct during the negative half-cycle of the input signal.If the voltage across the diode exceeds its forward voltage drop during the negative half-cycle, the diode becomes forward-biased, allowing current to flow and resulting in negative clipping.
-
-<i align="center">
-  
-![Negative side clipping](https://raw.githubusercontent.com/Boule-mods/Distortion/main/Diode-Clipping/Images/clipping_neg.PNG)
-
-</i>
 
 ## Symetry
 
