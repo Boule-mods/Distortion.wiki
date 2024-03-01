@@ -15,7 +15,7 @@ In this configuration, the diode is oriented to allow current flow during the po
 
 In this configuration, the diode is oriented to conduct during the negative half-cycle of the input signal.If the voltage across the diode exceeds its forward voltage drop during the negative half-cycle, the diode becomes forward-biased, allowing current to flow and resulting in negative clipping.
 
-## Symetry
+## Symmetry
 
 Symmetry, as a characteristic in diode clipping circuits, plays a pivotal role in shaping the balance and contour of waveforms. This characteristic encompasses the intentional arrangement of components to either create an even and uniform response in both positive and negative excursions of the input signal, or to deliberately introduce imbalances for asymmetrical distortion profiles.
 
